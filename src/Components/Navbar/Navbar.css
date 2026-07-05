@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.main-div{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(42, 60, 54);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 8rem;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.leftSide{
+    font-weight: bold;
+}
+
+.rightSide{
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+}
